@@ -1,3 +1,2 @@
-## Welcome to the Server-Administration wiki!
 
-Test
+![Server Topology](assets/Server-Monitoring-Topology.png)
