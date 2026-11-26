@@ -1,0 +1,1 @@
+[Main Page](https://github.com/Zai4ikManiak/Cyber-Security-Study/wiki)
